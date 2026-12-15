@@ -68,7 +68,7 @@ body::before{transform:translateY(calc(var(--sy,0) * -.07px))}
 <footer>© 2026 Vryo. Not affiliated with any game publisher.</footer></div>
 <script>
 // Paste your hosted download links here (for example GitHub Releases).
-const LINKS={arm:"Vryo-Free-AppleSilicon.zip",intel:"Vryo-Free-Intel.zip"};
+const LINKS={arm:"https://github.com/saturnfn909-dev/vryo/releases/latest/download/Vryo-Free-AppleSilicon.zip",intel:"https://github.com/saturnfn909-dev/vryo/releases/latest/download/Vryo-Free-Intel.zip"};
 const D={hex:"#00ffd1",lines:1,t:0,dot:0,out:1,len:6,th:2,gap:3,ds:2},P=(n,o)=>({n,...D,...o});
 const S=[P("Small cross",{hex:"#00ffff",len:4,th:1,gap:2}),P("Dot",{hex:"#ffffff",lines:0,dot:1,ds:3}),P("Cross + dot",{hex:"#39ff14",dot:1,len:4}),P("T-shape",{hex:"#ffe600",t:1,len:5}),P("High visibility",{hex:"#ff00ff",th:3}),P("Purple",{hex:"#a855f7",dot:1,len:5})];
 const cv=document.getElementById("cv"),g=cv.getContext("2d");g.scale(2,2);
